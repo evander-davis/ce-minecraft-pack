@@ -5,6 +5,14 @@ file = "ce-prelaunch.ps1"
 hash = "f4fae48650514b4b47986c96d7a095bee9f607ca44935862acc1365662372a48"
 
 [[files]]
+file = "config/Mekanism/generator-storage.toml"
+hash = "c7645ebe394e474e040d05d4609838f8e0b7aa110a0f6cfc312a9c0d979a9765"
+
+[[files]]
+file = "config/Mekanism/generators.toml"
+hash = "a5d0136fc1de614064a5b75a25e250b585f43e402263405bfd485560d81fe845"
+
+[[files]]
 file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
@@ -43,6 +51,14 @@ hash = "113f7dfc56b7b2efdc782e45356c87c47174bb76dc34dcef24ca2ec32c7908e1"
 [[files]]
 file = "config/aether/sun_altar_whitelist.json"
 hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "config/almostunified/startup.json"
+hash = "b4ce4d99b37a679b372fd2d5c34113f0b79adfe67a5b830e4fb5a20f47951278"
+
+[[files]]
+file = "config/almostunified/unification/materials.json"
+hash = "cfe60be169f7e960d98f56a06b3cf91e5e56a8b08aa93857b64ebff4e94ff9d2"
 
 [[files]]
 file = "config/apotheosis/apotheosis.cfg"
@@ -1242,7 +1258,7 @@ hash = "d8a63933ec4757186a594debea59dd35724a0a895fe601b324f96217c28312df"
 
 [[files]]
 file = "config/moreculling.toml"
-hash = "db63bd41fae1b92828f13b34b93215549ca167ccf44a4c09d050fe559fa203a5"
+hash = "55581f9630c3551bc5e53e6a3c6c4104a3e946101de3c998cbd240b9cf370e99"
 
 [[files]]
 file = "config/mystical_missing_items-common.toml"
@@ -1502,6 +1518,11 @@ hash = "59c9a1f969edd0ba1da9ba5ad6975951513225d0304a692c3d4c862e2360940c"
 metafile = true
 
 [[files]]
+file = "mods/almostunified.pw.toml"
+hash = "46e19e170a2d2f107f22bd939df9f90d25f5a4e1716b4e14f8fe65d518f0d0c8"
+metafile = true
+
+[[files]]
 file = "mods/apotheosis.pw.toml"
 hash = "009fc9087a06c427972f2017de32bb7d865d6f7d248aa3c4a9e81b4f63115df8"
 metafile = true
@@ -1672,6 +1693,10 @@ hash = "cb5031e24f4b509eb1613c7b58c44c841fecd19299447233820dcaebb12bff95"
 [[files]]
 file = "mods/ce_mystical_rebalance-neoforge-1.21.1-1.0.5.jar"
 hash = "f0d655b4b4890951ed64dfc951fbd742eafd73cd1c726f8ae215d7c73d530046"
+
+[[files]]
+file = "mods/ce_ore_compat-1.0.0.jar"
+hash = "6713fa6e7eb7c8dd179f9c1df4e44764de6167b3d4059d7c8d07d7d4fe8518fa"
 
 [[files]]
 file = "mods/ce_rain_everywhere-1.0.0.jar"
@@ -2227,8 +2252,8 @@ hash = "290b13afab94146d1159d821b73c8c98f5299b4df75fd28e826f9fd409e9bb40"
 metafile = true
 
 [[files]]
-file = "mods/mining_dimensions-neoforge-1.21.1-0.2.5.jar"
-hash = "360db3c92a79aaef990d7d1b9ea0e019c037f92b7c96107089b3c07576c1dff7"
+file = "mods/mining_dimensions-neoforge-1.21.1-0.2.6.jar"
+hash = "05cf502b43e6cfda5bce40706bdf109741a1073f1a83013d174f258c203cc791"
 
 [[files]]
 file = "mods/mns-moogs-nether-structures.pw.toml"
@@ -2551,6 +2576,16 @@ hash = "c2ce0fb5f77dad39fc9ef103b3a30a8131faa202ab344cb98b399f2704ba8bc2"
 metafile = true
 
 [[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "2e42245826ce70d4ad673addb0e5244da388841f1484f03ee5a9426ee33b2229"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "aa000600e9f80f58608b843407cffb8eeed3b37d03582e44f34e62403a6cf93b"
+metafile = true
+
+[[files]]
 file = "mods/swinging-lanterns.pw.toml"
 hash = "3c6b1723b53f1f336ee70a340e8b540b9544fea4bee07c24053def6d1ccfbdac"
 metafile = true
@@ -2593,6 +2628,11 @@ metafile = true
 [[files]]
 file = "mods/towns-and-towers.pw.toml"
 hash = "d9a5b02ffd50154e99ef15135e2929282055071efd75fee2b510bf9acb734148"
+metafile = true
+
+[[files]]
+file = "mods/trash-cans.pw.toml"
+hash = "f06c6e7b5cc7edea84e39bcc7e42f9f329dc24d2ed9dcb0953a0e52a8a898250"
 metafile = true
 
 [[files]]

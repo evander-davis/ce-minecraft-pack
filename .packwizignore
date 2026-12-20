@@ -11,6 +11,7 @@ Invoke-Packwiz.ps1
 Test-Pack.ps1
 Build-Prism-Starter.ps1
 Build-CropTags.py
+Build-OreCompat.py
 /prism/
 /dist/
 *.zip

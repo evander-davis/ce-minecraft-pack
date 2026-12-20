@@ -33,6 +33,7 @@ $forbiddenFiles = @(
     'AGENTS.md',
     'Build-Prism-Starter.ps1',
     'Build-CropTags.py',
+    'Build-OreCompat.py',
     'Invoke-Packwiz.ps1',
     'README.md',
     'Test-Pack.ps1',
