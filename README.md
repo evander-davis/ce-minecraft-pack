@@ -65,6 +65,7 @@ The updater must never manage the following player state:
 - `saves/`, `screenshots/`, and `schematics/`
 - `servers.dat`
 - world-specific JEI and Inventory Profiles Next state
+- personal Collapsible Groups settings, expansion state and custom groups. C&E reserves the `ce_` prefix for shared group definitions.
 
 `.packwizignore` prevents these paths from entering `index.toml`. `Test-Pack.ps1` independently checks the resulting index.
 
@@ -115,3 +116,11 @@ The existing `ce-loot-integration` addon is updated to **1.2.0**. It preserves t
 Fargo's existing integrations are excluded from the extra rolls. New base chances are 3%, 5%, 6%, and 8% respectively; legendary bases appear only in the endgame pool at 0.8% overall. Finished talismans are not injected. Decorative containers, junk, progression dispensers, spawners, entity loot, and nested helper tables are excluded.
 
 Editable source: `/home/evand/Projects/minecraft/ce_pack_tools/`. Build through `Build-LootAddon.ps1` from a hash-verified canonical inventory and run its regression validation. The generated `META-INF/ce-accessory-loot-audit.json` inside the addon records exact targets, probabilities, themes, and exclusions. Prism/Minecraft validation launches use workspace 2.
+
+## Farming, ore charts and JEI groups (1.4.18)
+
+Mystical Agriculture and its addons now register their full crop sets. Seed availability follows the installed materials and mods. Craft the seed bases and use the Infusion Altar for resource seeds. Boss materials and the Mystical Automation Crafter are enabled. Farming for Blockheads already supplies red fertilizer. PneumaticCraft adds compressed iron and crop supports. Crouching checks all nearby positions for plants, with the default 40% chance of a growth attempt per plant.
+
+C&E Farm Compatibility adds Biomes We've Gone cutting, milling, extraction, food and market recipes, adjusts the Cozy Home Stump Chair and connects Reliquary XP to Create Enchantment Industry. Its Java 21 source is in the maintainer's `ce-farm-compat` project alongside `ce-mystical-rebalance`.
+
+Just Enough Resources displays ore frequency by Y level in JEI. The 47 added modded ore charts use samples from 1,024 chunks each in the Overworld and Nether. Results vary with terrain. Left-click a group in JEI to expand or collapse it. Collapsible Groups 1.4.4 works with the JEI version required by Petrolpark. Growth Accelerator Tiers 1.0.4 works with NeoForge 21.1.244.

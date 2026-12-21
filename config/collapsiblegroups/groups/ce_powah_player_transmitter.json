@@ -1,0 +1,40 @@
+{
+  "id": "ce_powah_player_transmitter",
+  "name": {
+    "translate": "collapsible_groups.group.ce_powah_player_transmitter",
+    "fallback": "Powah Player Transmitter"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "powah:player_transmitter_starter"
+      },
+      {
+        "type": "item",
+        "id": "powah:player_transmitter_basic"
+      },
+      {
+        "type": "item",
+        "id": "powah:player_transmitter_hardened"
+      },
+      {
+        "type": "item",
+        "id": "powah:player_transmitter_blazing"
+      },
+      {
+        "type": "item",
+        "id": "powah:player_transmitter_niotic"
+      },
+      {
+        "type": "item",
+        "id": "powah:player_transmitter_spirited"
+      },
+      {
+        "type": "item",
+        "id": "powah:player_transmitter_nitro"
+      }
+    ]
+  }
+}

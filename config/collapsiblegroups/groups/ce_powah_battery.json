@@ -1,0 +1,40 @@
+{
+  "id": "ce_powah_battery",
+  "name": {
+    "translate": "collapsible_groups.group.ce_powah_battery",
+    "fallback": "Powah Battery"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "powah:battery_starter"
+      },
+      {
+        "type": "item",
+        "id": "powah:battery_basic"
+      },
+      {
+        "type": "item",
+        "id": "powah:battery_hardened"
+      },
+      {
+        "type": "item",
+        "id": "powah:battery_blazing"
+      },
+      {
+        "type": "item",
+        "id": "powah:battery_niotic"
+      },
+      {
+        "type": "item",
+        "id": "powah:battery_spirited"
+      },
+      {
+        "type": "item",
+        "id": "powah:battery_nitro"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ce_powah_energizing_rod",
+  "name": {
+    "translate": "collapsible_groups.group.ce_powah_energizing_rod",
+    "fallback": "Powah Energizing Rod"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "powah:energizing_rod_starter"
+      },
+      {
+        "type": "item",
+        "id": "powah:energizing_rod_basic"
+      },
+      {
+        "type": "item",
+        "id": "powah:energizing_rod_hardened"
+      },
+      {
+        "type": "item",
+        "id": "powah:energizing_rod_blazing"
+      },
+      {
+        "type": "item",
+        "id": "powah:energizing_rod_niotic"
+      },
+      {
+        "type": "item",
+        "id": "powah:energizing_rod_spirited"
+      },
+      {
+        "type": "item",
+        "id": "powah:energizing_rod_nitro"
+      }
+    ]
+  }
+}

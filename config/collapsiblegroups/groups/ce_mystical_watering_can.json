@@ -1,0 +1,56 @@
+{
+  "id": "ce_mystical_watering_can",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mystical_watering_can",
+    "fallback": "Mystical Watering Can"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mysticalagriculture:inferium_watering_can"
+      },
+      {
+        "type": "item",
+        "id": "mysticalagriculture:prudentium_watering_can"
+      },
+      {
+        "type": "item",
+        "id": "mysticalagriculture:tertium_watering_can"
+      },
+      {
+        "type": "item",
+        "id": "mysticalagriculture:imperium_watering_can"
+      },
+      {
+        "type": "item",
+        "id": "mysticalagriculture:supremium_watering_can"
+      },
+      {
+        "type": "item",
+        "id": "mysticalagriculture:awakened_supremium_watering_can"
+      },
+      {
+        "type": "item",
+        "id": "mystical_missing_items:insanium_watering_can"
+      },
+      {
+        "type": "item",
+        "id": "mysticalextendedtier:ornium_watering_can"
+      },
+      {
+        "type": "item",
+        "id": "mysticalextendedtier:lightium_watering_can"
+      },
+      {
+        "type": "item",
+        "id": "mysticalextendedtier:tornium_watering_can"
+      },
+      {
+        "type": "item",
+        "id": "mysticalextendedtier:ouranium_watering_can"
+      }
+    ]
+  }
+}

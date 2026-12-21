@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_injecting_factory",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_injecting_factory",
+    "fallback": "Mekanism Injecting Factory"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_injecting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_injecting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_injecting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_injecting_factory"
+      }
+    ]
+  }
+}

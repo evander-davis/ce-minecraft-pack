@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_pressurized_tube",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_pressurized_tube",
+    "fallback": "Mekanism Pressurized Tube"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_pressurized_tube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_pressurized_tube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_pressurized_tube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_pressurized_tube"
+      }
+    ]
+  }
+}

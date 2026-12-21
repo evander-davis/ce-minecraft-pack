@@ -1,0 +1,40 @@
+{
+  "id": "ce_powah_energy_hopper",
+  "name": {
+    "translate": "collapsible_groups.group.ce_powah_energy_hopper",
+    "fallback": "Powah Energy Hopper"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "powah:energy_hopper_starter"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_hopper_basic"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_hopper_hardened"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_hopper_blazing"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_hopper_niotic"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_hopper_spirited"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_hopper_nitro"
+      }
+    ]
+  }
+}

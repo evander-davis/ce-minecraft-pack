@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_energy_cube",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_energy_cube",
+    "fallback": "Mekanism Energy Cube"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_energy_cube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_energy_cube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_energy_cube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_energy_cube"
+      }
+    ]
+  }
+}

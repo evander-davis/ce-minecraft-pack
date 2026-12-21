@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_universal_cable",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_universal_cable",
+    "fallback": "Mekanism Universal Cable"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_universal_cable"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_universal_cable"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_universal_cable"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_universal_cable"
+      }
+    ]
+  }
+}

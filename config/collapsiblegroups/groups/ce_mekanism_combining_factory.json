@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_combining_factory",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_combining_factory",
+    "fallback": "Mekanism Combining Factory"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_combining_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_combining_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_combining_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_combining_factory"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ce_powah_solar_panel",
+  "name": {
+    "translate": "collapsible_groups.group.ce_powah_solar_panel",
+    "fallback": "Powah Solar Panel"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "powah:solar_panel_starter"
+      },
+      {
+        "type": "item",
+        "id": "powah:solar_panel_basic"
+      },
+      {
+        "type": "item",
+        "id": "powah:solar_panel_hardened"
+      },
+      {
+        "type": "item",
+        "id": "powah:solar_panel_blazing"
+      },
+      {
+        "type": "item",
+        "id": "powah:solar_panel_niotic"
+      },
+      {
+        "type": "item",
+        "id": "powah:solar_panel_spirited"
+      },
+      {
+        "type": "item",
+        "id": "powah:solar_panel_nitro"
+      }
+    ]
+  }
+}

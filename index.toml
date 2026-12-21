@@ -597,6 +597,202 @@ file = "config/cataclysm-common.toml"
 hash = "61926b9ce81d6d44ac25e367b67e5642235fa026e6dddd6be54e0c2965570cc7"
 
 [[files]]
+file = "config/collapsiblegroups/groups/ce_ae2_cell_component.json"
+hash = "6203039724cd6d34f8b3d9d4d36b3864c44119466ff3e1764e0ddd145aa45c52"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_ae2_crafting_storage.json"
+hash = "d3d02cfa2817e8e577a4d4f855bdcf7a9708067869ec86910ea41a197776a171"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_ae2_fluid_storage_cell.json"
+hash = "4ff61c5f1d4dbe9d7cdc4672050f7845fc57b37230ae6bdecb7a12b19e3e69a5"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_ae2_item_storage_cell.json"
+hash = "9072bb0c376a31cd661ce3a07b29c632184343973072820d4181f19b635bab89"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_ae2_portable_fluid_cell.json"
+hash = "e0b783002dbc903d99e60d966b11f9b8fbb3f6e4aa48aeb252a648a12fa20c56"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_ae2_portable_item_cell.json"
+hash = "3175e0d836b37117a295228c3737dd3eb1dcda2d6d94b16c6ae2d7e9ee494ea7"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_dyes.json"
+hash = "43eed0c965bd1562b2b4448ad7951b337d223d335adf5806dbf061bce9c6f1a0"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_elevators.json"
+hash = "694ffb741f5994e5c6d171fd601732c2053663dbf80c545d2bb2d0d7691cc309"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_bin.json"
+hash = "33be202485acc35082dd121bded545ae6c30a2cdf419185f8a032e48561b8a3d"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_chemical_tank.json"
+hash = "1954984668ae8782af4177180651460cc781a561bae1693b334e988b844e1723"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_combining_factory.json"
+hash = "3b198d4e1e959818550302f9ffaa8240b15a8640e9141316b9011f4f92552260"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_compressing_factory.json"
+hash = "be607aa4aded3f1846da4e81a2134662b7f2e6ac639063f05fd377fd8800a2df"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_control_circuit.json"
+hash = "eeb18489ec8e8ba4395cfef98ee28aa1d0c0d8648016ed4142e2ee97f1342201"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_crushing_factory.json"
+hash = "27ab49273eb5098c2c42f053ce82bbf2f4a2fda9ba4fdac83858b705287bc6ea"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_energy_cube.json"
+hash = "38755890753dfc7b0d1a7c3e4df6fb503a0e264be7e2497932534ebfcccc5c86"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_enriching_factory.json"
+hash = "67edf830f52d4bb7c1b50e35706bf27329c5a841f4d9e65e0e1735e82978c9b3"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_fluid_tank.json"
+hash = "97787635f246e57d19c436bdfd3791ecf340bb67c458a6450fa26aeb532a4448"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_induction_cell.json"
+hash = "78821b9c51c7daf1b66f1d2372cb4458c18018eb49bc6607eaa0d7106c1a864f"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_induction_provider.json"
+hash = "52607e641b14736588ad18470119c173fa6e5821c4c9a04d8b4ee83c152e1edf"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_infusing_factory.json"
+hash = "eae434378aa4307560826e03abfdc5b68a6510ac63ef7789a252175496dc214f"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_injecting_factory.json"
+hash = "7a2002623a25299ff209b9d020d753b975c517a8c01d73d531870f79075e9d6e"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_logistical_transporter.json"
+hash = "b728982284e1b73d7a96ac81e670c056910c0780247a824af70ce75d6ffd5698"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_mechanical_pipe.json"
+hash = "048b6811488427ca997a454189126f7ec620204d06c48fa2a7f7f0181a1cb0a0"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_pressurized_tube.json"
+hash = "18f7eab2b410d3766f57eccb0cb91ad12176a59fc36a6f8ce82336bdc711cf4d"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_purifying_factory.json"
+hash = "ad41f4fc74aa65d7e2ed65ed6c59365361a7975e6adc255303022999fdb9aa6e"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_sawing_factory.json"
+hash = "8f4919d6a41247ad6a7c3a0e2f79964bcd13896fb39cd1df5c6696ee800de9d6"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_smelting_factory.json"
+hash = "0b5cf7198b05afd99316b7442371fe22ff7da0192488ae82b2aacedc924ad660"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_thermodynamic_conductor.json"
+hash = "b2a8758b6de2ffe246fc5c39e78299c05f271e61aa77df396dc897dc0a0fdb91"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_tier_installer.json"
+hash = "74130bce4fbfd731b5f0c7fa8e816873d86b204099870511272ef26180504453"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mekanism_universal_cable.json"
+hash = "714462fe2baf47c4f9d1c00bb45477279cfe01ca75f1f453dbe8986f973eebdb"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mystical_farmland.json"
+hash = "4f1374ab8115f8040b6304f24f1777f0cdb83ee6ae1afbd7c9c8de1ece869e3d"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mystical_growth_accelerator.json"
+hash = "3fcbb496cc61d2960a54408a75e4929c94b8773a4a2d9d0d2b21009e52b577ba"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_mystical_watering_can.json"
+hash = "676a0457cddebe72550a4bfc5727c0031bb421b59707637958150ea9e469a38b"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_powah_battery.json"
+hash = "14a156df4e61373720a5c792b6270ace98379fb863ed6ffedf4e6f8ddac5dc22"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_powah_ender_cell.json"
+hash = "098a21b11882f7b8143671a7b7af8dd62c0523152197b44f41efefc1d95ccdb2"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_powah_ender_gate.json"
+hash = "edb6cf621e563b0969141848ce587de5d17fee3219ebe546c65d1c0995cad2ae"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_powah_energizing_rod.json"
+hash = "fa1cfe3b1dc8231459db350c87317ba49d18a14c36798274b2250526d1251580"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_powah_energy_cable.json"
+hash = "2064af6e18a2a040aef59d1615c266e912d31fd78eb6a2dabfb20e70877b14a4"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_powah_energy_cell.json"
+hash = "c55a0a5554f64db914f606ced0c15ac80982ba05a863130e93720369e8e79de3"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_powah_energy_discharger.json"
+hash = "634d0f1ab5092ef42b41e63bdd071e2e27eecb2271861be2e32225e122e61a2b"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_powah_energy_hopper.json"
+hash = "b0b6bb6c862f02aa0d9f5707ee3a6115199115b8ce26955627a58df9d6b34359"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_powah_furnator.json"
+hash = "ca1cd332aa97512b44fbf4b04bbf40b1e1a31dd4ec1b49060e0a92754dce76d6"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_powah_magmator.json"
+hash = "75fee7a55635a0d7c734a0f18082fbe4ef8fafa46a0650cf0deb96e4ff1b73db"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_powah_player_transmitter.json"
+hash = "d67385aacc3dd324090481acbf0a3b5cba53329b0f79d08c77d933649d29a3fa"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_powah_reactor.json"
+hash = "134fb35152aadfe06b3f20e5e390aefc535bc5edb6017ad2ace757a4ff0350a0"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_powah_solar_panel.json"
+hash = "9cd5d2b46d2f76b1b8c40c9783aad331422796c70466fc55c04268563aaa931a"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_powah_thermo_generator.json"
+hash = "1d2d26a236fb7048f98cd94445cf734d9a5d10e659dd6a6bd72521ae6b3705b9"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_seats.json"
+hash = "512e5c204d7d7d98e3906eabba70e5a601a085fce1f592615152019075cf9b1a"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_toolboxes.json"
+hash = "405ac011fac80671ed6c15cfaf0fc39b4a5ec3889c2cc3169f093a8ee0bd571c"
+
+[[files]]
 file = "config/comforts-common.toml"
 hash = "1f21c10bfce9cd25aea641046a79df88867f68ba8ba3838a5e1662521f9f06a2"
 
@@ -1266,7 +1462,7 @@ hash = "de06b42bdb4c4a929918fde86f39b99de1448fcb4b62f0785861e5afb4a8d473"
 
 [[files]]
 file = "config/mysticalagradditions-common.toml"
-hash = "dfb96fe369cd0d27e09ec580581972a420e21df25fc7115d70913590984a4a29"
+hash = "66e5735d954ef21c6a066d30307e829b6753c682d431390181d7677c88785f6c"
 
 [[files]]
 file = "config/mysticalagriculture-common.toml"
@@ -1274,7 +1470,7 @@ hash = "585585e90f7910a2f1b07032b464fd9ce087eba56895eeef95bc1d0f59d1e316"
 
 [[files]]
 file = "config/mysticalautomation-common.toml"
-hash = "abc0bf14d3a8e5407c6a84c4a9361b975208d7003adf38e06c00ade5eb2e7490"
+hash = "fdaf528c4d36efade370c27ed9ad6240bf2171712ef6e396199cca6d11daec74"
 
 [[files]]
 file = "config/mysticalextendedtier-common.toml"
@@ -1471,6 +1667,10 @@ hash = "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c"
 [[files]]
 file = "config/trender.json"
 hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
+
+[[files]]
+file = "config/twerkcropgrowth-common.toml"
+hash = "6b87327790d5db8f69f005cbf6183a1a8213f8cc944effd30f2b2600756db467"
 
 [[files]]
 file = "config/twilightforest-client.toml"
@@ -1683,16 +1883,16 @@ file = "mods/ce-worldgen-compat-1.0.1.jar"
 hash = "064b654894576e6e548d8649254e002f18d53526494f59db780a8e8965bd38d2"
 
 [[files]]
-file = "mods/ce_crop_tags-1.0.0.jar"
-hash = "1a0a6d50171b915f55856748013d1ca774e9322991a84bb2ea2235dabc409ce9"
+file = "mods/ce_farm_compat-neoforge-1.21.1-1.0.0.jar"
+hash = "270f4c11b44fd0caace745214d240ef7c43e73d70d02b866fee8870732109c55"
 
 [[files]]
 file = "mods/ce_mystical_expansion-neoforge-1.21.1-1.0.0.jar"
 hash = "cb5031e24f4b509eb1613c7b58c44c841fecd19299447233820dcaebb12bff95"
 
 [[files]]
-file = "mods/ce_mystical_rebalance-neoforge-1.21.1-1.0.5.jar"
-hash = "f0d655b4b4890951ed64dfc951fbd742eafd73cd1c726f8ae215d7c73d530046"
+file = "mods/ce_mystical_rebalance-neoforge-1.21.1-1.0.6.jar"
+hash = "0e99cae781a2f28498be285f1a6dc23bf586aa1e992adbe835c9eca9d181fdc0"
 
 [[files]]
 file = "mods/ce_ore_compat-1.0.0.jar"
@@ -1725,6 +1925,11 @@ metafile = true
 [[files]]
 file = "mods/codechicken-lib-1-8.pw.toml"
 hash = "107f1089debe869dc912e119eedbc3f6b523dbdd8193719ba51ce476914f4f5a"
+metafile = true
+
+[[files]]
+file = "mods/collapsible-groups.pw.toml"
+hash = "a7483c5d75385f0da257da9566a9a563f08879b14f25e60273275aa6ffbc7851"
 metafile = true
 
 [[files]]
@@ -2022,6 +2227,11 @@ hash = "bac64d66334b78287575f7717aeb542bf4871c0fda866e9a9df4c080f7fdfed7"
 metafile = true
 
 [[files]]
+file = "mods/growth-accelerator-tiers.pw.toml"
+hash = "1a7d84976f2fd498a6aeaa17c7592f0f3502081c36f8e0b56d4b32072392b679"
+metafile = true
+
+[[files]]
 file = "mods/guideme.pw.toml"
 hash = "62637d9fa6059eee6042ffe48185a94621d4f45e0c3e77397b4e19cbbcbc59fb"
 metafile = true
@@ -2134,6 +2344,11 @@ metafile = true
 [[files]]
 file = "mods/just-dire-things.pw.toml"
 hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-resources-jer.pw.toml"
+hash = "397f35d7eccfd938827dc2e16fad9619213604b5e9f81d0d54f0674b1d3df6b6"
 metafile = true
 
 [[files]]
@@ -2436,6 +2651,11 @@ hash = "5b30dafc9e96471978376ee010cec0ddf592377ac94192c9370cb37973e1e95f"
 metafile = true
 
 [[files]]
+file = "mods/pneumaticcraft-repressurized.pw.toml"
+hash = "91398d6341806e725e8d177880accf5348ad1792ffdff53dd7d58c355be4e2fb"
+metafile = true
+
+[[files]]
 file = "mods/powah-rearchitected.pw.toml"
 hash = "a6f8726db6be3d6efc3a3561166db9d30d48dc2feef5e5d7e0ecbff86b3a2f82"
 metafile = true
@@ -2456,6 +2676,11 @@ hash = "6a07261762a29c6108ea6030ec71ff6801e03127a0004cf105490004c77eacf5"
 metafile = true
 
 [[files]]
+file = "mods/pylons.pw.toml"
+hash = "82acd60100d09ee3b5ba08a4da07ae2c733e10493682ce30a4b044577d7ab43f"
+metafile = true
+
+[[files]]
 file = "mods/refurbished-furniture.pw.toml"
 hash = "208de52370a896983814bd3f69ed0e2b46ca52d99603656562f3890f96d151da"
 metafile = true
@@ -2463,6 +2688,11 @@ metafile = true
 [[files]]
 file = "mods/relics-mod.pw.toml"
 hash = "a63a24d0d6357d1ca0f72dc60351ff2c18d708be6ee1f6f8f9dcfd5f25983ceb"
+metafile = true
+
+[[files]]
+file = "mods/reliquary-reincarnations.pw.toml"
+hash = "97affdcdd7cbe070706df479ae19f078bb67893191ebd5f1a0b7fb535ee6d579"
 metafile = true
 
 [[files]]
@@ -2638,6 +2868,11 @@ metafile = true
 [[files]]
 file = "mods/trek.pw.toml"
 hash = "856519bd5d0f0736c86a2ebbc833b8499075be4b1d6613988f4e5104ba2d9a32"
+metafile = true
+
+[[files]]
+file = "mods/twerk-crop-growth.pw.toml"
+hash = "afd6edb7b250a72c0254e14ff5eaaacb2ad9dc02aac74ac2c3c8337d032c58c3"
 metafile = true
 
 [[files]]

@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_fluid_tank",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_fluid_tank",
+    "fallback": "Mekanism Fluid Tank"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_fluid_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_fluid_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_fluid_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_fluid_tank"
+      }
+    ]
+  }
+}

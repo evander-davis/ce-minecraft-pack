@@ -1,0 +1,40 @@
+{
+  "id": "ce_powah_furnator",
+  "name": {
+    "translate": "collapsible_groups.group.ce_powah_furnator",
+    "fallback": "Powah Furnator"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "powah:furnator_starter"
+      },
+      {
+        "type": "item",
+        "id": "powah:furnator_basic"
+      },
+      {
+        "type": "item",
+        "id": "powah:furnator_hardened"
+      },
+      {
+        "type": "item",
+        "id": "powah:furnator_blazing"
+      },
+      {
+        "type": "item",
+        "id": "powah:furnator_niotic"
+      },
+      {
+        "type": "item",
+        "id": "powah:furnator_spirited"
+      },
+      {
+        "type": "item",
+        "id": "powah:furnator_nitro"
+      }
+    ]
+  }
+}

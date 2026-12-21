@@ -1,0 +1,40 @@
+{
+  "id": "ce_powah_reactor",
+  "name": {
+    "translate": "collapsible_groups.group.ce_powah_reactor",
+    "fallback": "Powah Reactor"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "powah:reactor_starter"
+      },
+      {
+        "type": "item",
+        "id": "powah:reactor_basic"
+      },
+      {
+        "type": "item",
+        "id": "powah:reactor_hardened"
+      },
+      {
+        "type": "item",
+        "id": "powah:reactor_blazing"
+      },
+      {
+        "type": "item",
+        "id": "powah:reactor_niotic"
+      },
+      {
+        "type": "item",
+        "id": "powah:reactor_spirited"
+      },
+      {
+        "type": "item",
+        "id": "powah:reactor_nitro"
+      }
+    ]
+  }
+}

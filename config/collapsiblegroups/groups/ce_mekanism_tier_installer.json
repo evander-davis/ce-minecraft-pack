@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_tier_installer",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_tier_installer",
+    "fallback": "Mekanism Tier Installer"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_tier_installer"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_tier_installer"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_tier_installer"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_tier_installer"
+      }
+    ]
+  }
+}

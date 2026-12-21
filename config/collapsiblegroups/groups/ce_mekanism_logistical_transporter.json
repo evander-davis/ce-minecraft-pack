@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_logistical_transporter",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_logistical_transporter",
+    "fallback": "Mekanism Logistical Transporter"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_logistical_transporter"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_logistical_transporter"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_logistical_transporter"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_logistical_transporter"
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ce_mystical_farmland",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mystical_farmland",
+    "fallback": "Mystical Farmland"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mysticalagriculture:inferium_farmland"
+      },
+      {
+        "type": "item",
+        "id": "mysticalagriculture:prudentium_farmland"
+      },
+      {
+        "type": "item",
+        "id": "mysticalagriculture:tertium_farmland"
+      },
+      {
+        "type": "item",
+        "id": "mysticalagriculture:imperium_farmland"
+      },
+      {
+        "type": "item",
+        "id": "mysticalagriculture:supremium_farmland"
+      },
+      {
+        "type": "item",
+        "id": "mysticalagradditions:insanium_farmland"
+      },
+      {
+        "type": "item",
+        "id": "mysticalextendedtier:ornium_farmland"
+      },
+      {
+        "type": "item",
+        "id": "mysticalextendedtier:lightium_farmland"
+      },
+      {
+        "type": "item",
+        "id": "mysticalextendedtier:tornium_farmland"
+      },
+      {
+        "type": "item",
+        "id": "mysticalextendedtier:ouranium_farmland"
+      }
+    ]
+  }
+}

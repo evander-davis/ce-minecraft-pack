@@ -1,0 +1,40 @@
+{
+  "id": "ce_powah_energy_cable",
+  "name": {
+    "translate": "collapsible_groups.group.ce_powah_energy_cable",
+    "fallback": "Powah Energy Cable"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "powah:energy_cable_starter"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_cable_basic"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_cable_hardened"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_cable_blazing"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_cable_niotic"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_cable_spirited"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_cable_nitro"
+      }
+    ]
+  }
+}

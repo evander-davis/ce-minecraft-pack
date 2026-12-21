@@ -1,0 +1,40 @@
+{
+  "id": "ce_powah_energy_discharger",
+  "name": {
+    "translate": "collapsible_groups.group.ce_powah_energy_discharger",
+    "fallback": "Powah Energy Discharger"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "powah:energy_discharger_starter"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_discharger_basic"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_discharger_hardened"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_discharger_blazing"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_discharger_niotic"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_discharger_spirited"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_discharger_nitro"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_enriching_factory",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_enriching_factory",
+    "fallback": "Mekanism Enriching Factory"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_enriching_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_enriching_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_enriching_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_enriching_factory"
+      }
+    ]
+  }
+}

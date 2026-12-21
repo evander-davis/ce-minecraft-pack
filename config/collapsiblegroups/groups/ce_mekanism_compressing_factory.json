@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_compressing_factory",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_compressing_factory",
+    "fallback": "Mekanism Compressing Factory"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_compressing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_compressing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_compressing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_compressing_factory"
+      }
+    ]
+  }
+}

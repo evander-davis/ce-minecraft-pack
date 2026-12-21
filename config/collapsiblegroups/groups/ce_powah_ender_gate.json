@@ -1,0 +1,40 @@
+{
+  "id": "ce_powah_ender_gate",
+  "name": {
+    "translate": "collapsible_groups.group.ce_powah_ender_gate",
+    "fallback": "Powah Ender Gate"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "powah:ender_gate_starter"
+      },
+      {
+        "type": "item",
+        "id": "powah:ender_gate_basic"
+      },
+      {
+        "type": "item",
+        "id": "powah:ender_gate_hardened"
+      },
+      {
+        "type": "item",
+        "id": "powah:ender_gate_blazing"
+      },
+      {
+        "type": "item",
+        "id": "powah:ender_gate_niotic"
+      },
+      {
+        "type": "item",
+        "id": "powah:ender_gate_spirited"
+      },
+      {
+        "type": "item",
+        "id": "powah:ender_gate_nitro"
+      }
+    ]
+  }
+}

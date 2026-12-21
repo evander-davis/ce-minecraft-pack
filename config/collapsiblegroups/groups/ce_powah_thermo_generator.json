@@ -1,0 +1,40 @@
+{
+  "id": "ce_powah_thermo_generator",
+  "name": {
+    "translate": "collapsible_groups.group.ce_powah_thermo_generator",
+    "fallback": "Powah Thermo Generator"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "powah:thermo_generator_starter"
+      },
+      {
+        "type": "item",
+        "id": "powah:thermo_generator_basic"
+      },
+      {
+        "type": "item",
+        "id": "powah:thermo_generator_hardened"
+      },
+      {
+        "type": "item",
+        "id": "powah:thermo_generator_blazing"
+      },
+      {
+        "type": "item",
+        "id": "powah:thermo_generator_niotic"
+      },
+      {
+        "type": "item",
+        "id": "powah:thermo_generator_spirited"
+      },
+      {
+        "type": "item",
+        "id": "powah:thermo_generator_nitro"
+      }
+    ]
+  }
+}

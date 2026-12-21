@@ -32,7 +32,6 @@ $forbiddenFiles = @(
     '.packwizignore',
     'AGENTS.md',
     'Build-Prism-Starter.ps1',
-    'Build-CropTags.py',
     'Build-OreCompat.py',
     'Invoke-Packwiz.ps1',
     'README.md',
@@ -48,6 +47,7 @@ $forbiddenFiles = @(
 
 $violations = $indexedPaths | Where-Object {
     $path = $_
+    ($path -like 'config/collapsiblegroups/*' -and $path -cnotmatch '^config/collapsiblegroups/groups/ce_[a-z0-9_]+\.json$') -or
     ($forbiddenFiles -contains $path) -or
     ($forbiddenPrefixes | Where-Object { $path.StartsWith($_, [StringComparison]::OrdinalIgnoreCase) })
 }

@@ -1,0 +1,40 @@
+{
+  "id": "ce_mystical_growth_accelerator",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mystical_growth_accelerator",
+    "fallback": "Mystical Growth Accelerator"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mysticalagriculture:inferium_growth_accelerator"
+      },
+      {
+        "type": "item",
+        "id": "mysticalagriculture:prudentium_growth_accelerator"
+      },
+      {
+        "type": "item",
+        "id": "mysticalagriculture:tertium_growth_accelerator"
+      },
+      {
+        "type": "item",
+        "id": "mysticalagriculture:imperium_growth_accelerator"
+      },
+      {
+        "type": "item",
+        "id": "mysticalagriculture:supremium_growth_accelerator"
+      },
+      {
+        "type": "item",
+        "id": "mysticalagriculture:awakened_supremium_growth_accelerator"
+      },
+      {
+        "type": "item",
+        "id": "mystical_missing_items:insanium_growth_accelerator"
+      }
+    ]
+  }
+}

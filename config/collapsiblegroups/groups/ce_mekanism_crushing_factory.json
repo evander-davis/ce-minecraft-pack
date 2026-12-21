@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_crushing_factory",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_crushing_factory",
+    "fallback": "Mekanism Crushing Factory"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_crushing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_crushing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_crushing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_crushing_factory"
+      }
+    ]
+  }
+}

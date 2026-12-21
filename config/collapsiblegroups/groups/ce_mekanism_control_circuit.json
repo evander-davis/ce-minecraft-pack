@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_control_circuit",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_control_circuit",
+    "fallback": "Mekanism Control Circuit"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_control_circuit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_control_circuit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_control_circuit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_control_circuit"
+      }
+    ]
+  }
+}

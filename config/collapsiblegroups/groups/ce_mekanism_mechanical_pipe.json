@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_mechanical_pipe",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_mechanical_pipe",
+    "fallback": "Mekanism Mechanical Pipe"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_mechanical_pipe"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_mechanical_pipe"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_mechanical_pipe"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_mechanical_pipe"
+      }
+    ]
+  }
+}

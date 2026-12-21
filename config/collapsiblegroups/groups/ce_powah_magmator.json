@@ -1,0 +1,40 @@
+{
+  "id": "ce_powah_magmator",
+  "name": {
+    "translate": "collapsible_groups.group.ce_powah_magmator",
+    "fallback": "Powah Magmator"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "powah:magmator_starter"
+      },
+      {
+        "type": "item",
+        "id": "powah:magmator_basic"
+      },
+      {
+        "type": "item",
+        "id": "powah:magmator_hardened"
+      },
+      {
+        "type": "item",
+        "id": "powah:magmator_blazing"
+      },
+      {
+        "type": "item",
+        "id": "powah:magmator_niotic"
+      },
+      {
+        "type": "item",
+        "id": "powah:magmator_spirited"
+      },
+      {
+        "type": "item",
+        "id": "powah:magmator_nitro"
+      }
+    ]
+  }
+}

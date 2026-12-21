@@ -1,0 +1,32 @@
+{
+  "id": "ce_ae2_portable_item_cell",
+  "name": {
+    "translate": "collapsible_groups.group.ce_ae2_portable_item_cell",
+    "fallback": "AE2 Portable Item Cell"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2:portable_item_cell_1k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_item_cell_4k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_item_cell_16k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_item_cell_64k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_item_cell_256k"
+      }
+    ]
+  }
+}

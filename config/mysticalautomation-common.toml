@@ -7,7 +7,7 @@
 
 	[Machines.Crafter]
 		#Should the Crafter be enabled?
-		enabled = false
+		enabled = true
 
 	[Machines.Farmer]
 		#Should the Farmer be enabled?

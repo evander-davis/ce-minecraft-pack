@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_bin",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_bin",
+    "fallback": "Mekanism Bin"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_bin"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_bin"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_bin"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_bin"
+      }
+    ]
+  }
+}

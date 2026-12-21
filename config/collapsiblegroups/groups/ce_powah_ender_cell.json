@@ -1,0 +1,40 @@
+{
+  "id": "ce_powah_ender_cell",
+  "name": {
+    "translate": "collapsible_groups.group.ce_powah_ender_cell",
+    "fallback": "Powah Ender Cell"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "powah:ender_cell_starter"
+      },
+      {
+        "type": "item",
+        "id": "powah:ender_cell_basic"
+      },
+      {
+        "type": "item",
+        "id": "powah:ender_cell_hardened"
+      },
+      {
+        "type": "item",
+        "id": "powah:ender_cell_blazing"
+      },
+      {
+        "type": "item",
+        "id": "powah:ender_cell_niotic"
+      },
+      {
+        "type": "item",
+        "id": "powah:ender_cell_spirited"
+      },
+      {
+        "type": "item",
+        "id": "powah:ender_cell_nitro"
+      }
+    ]
+  }
+}

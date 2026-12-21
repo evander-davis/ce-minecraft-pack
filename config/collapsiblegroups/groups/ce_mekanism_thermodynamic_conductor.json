@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_thermodynamic_conductor",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_thermodynamic_conductor",
+    "fallback": "Mekanism Thermodynamic Conductor"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_thermodynamic_conductor"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_thermodynamic_conductor"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_thermodynamic_conductor"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_thermodynamic_conductor"
+      }
+    ]
+  }
+}

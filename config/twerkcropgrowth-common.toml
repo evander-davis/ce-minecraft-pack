@@ -1,0 +1,17 @@
+[general]
+    random_tick_tries = 30
+    random_tick_chance = 0.6
+
+[twerk]
+    radius = 3
+    height = 1
+    # Version 3 samples positions before filtering for plants.
+    # Cover the full inclusive 8 x 4 x 8 scan on each crouch.
+    max_blocks = 256
+    chance = 0.4
+
+[sprint]
+    radius = 3
+    height = 1
+    max_blocks = 5
+    chance = 0.05

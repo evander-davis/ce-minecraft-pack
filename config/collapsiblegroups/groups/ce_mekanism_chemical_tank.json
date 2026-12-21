@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_chemical_tank",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_chemical_tank",
+    "fallback": "Mekanism Chemical Tank"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_chemical_tank"
+      }
+    ]
+  }
+}

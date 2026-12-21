@@ -1,0 +1,32 @@
+{
+  "id": "ce_ae2_fluid_storage_cell",
+  "name": {
+    "translate": "collapsible_groups.group.ce_ae2_fluid_storage_cell",
+    "fallback": "AE2 Fluid Storage Cell"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2:fluid_storage_cell_1k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluid_storage_cell_4k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluid_storage_cell_16k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluid_storage_cell_64k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluid_storage_cell_256k"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ce_ae2_portable_fluid_cell",
+  "name": {
+    "translate": "collapsible_groups.group.ce_ae2_portable_fluid_cell",
+    "fallback": "AE2 Portable Fluid Cell"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2:portable_fluid_cell_1k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_fluid_cell_4k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_fluid_cell_16k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_fluid_cell_64k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_fluid_cell_256k"
+      }
+    ]
+  }
+}

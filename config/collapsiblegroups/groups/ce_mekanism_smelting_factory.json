@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_smelting_factory",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_smelting_factory",
+    "fallback": "Mekanism Smelting Factory"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_smelting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_smelting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_smelting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_smelting_factory"
+      }
+    ]
+  }
+}

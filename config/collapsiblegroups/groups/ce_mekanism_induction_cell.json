@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_induction_cell",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_induction_cell",
+    "fallback": "Mekanism Induction Cell"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_induction_cell"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_induction_cell"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_induction_cell"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_induction_cell"
+      }
+    ]
+  }
+}

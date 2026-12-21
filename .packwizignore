@@ -10,7 +10,6 @@ AGENTS.md
 Invoke-Packwiz.ps1
 Test-Pack.ps1
 Build-Prism-Starter.ps1
-Build-CropTags.py
 Build-OreCompat.py
 /prism/
 /dist/
@@ -40,6 +39,11 @@ Build-OreCompat.py
 
 # Generated or player-specific mod state.
 /config/ars_nouveau/search_index/
+/config/collapsiblegroups/*.json
+/config/collapsiblegroups/*.toml
+/config/collapsiblegroups/lang/
+/config/collapsiblegroups/groups/*.json
+!/config/collapsiblegroups/groups/ce_*.json
 /config/inventoryprofilesnext/
 /config/jei/world/
 /config/iris.properties

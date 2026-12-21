@@ -1,0 +1,28 @@
+{
+  "id": "ce_mekanism_induction_provider",
+  "name": {
+    "translate": "collapsible_groups.group.ce_mekanism_induction_provider",
+    "fallback": "Mekanism Induction Provider"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_induction_provider"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_induction_provider"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_induction_provider"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_induction_provider"
+      }
+    ]
+  }
+}

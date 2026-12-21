@@ -1,0 +1,40 @@
+{
+  "id": "ce_powah_energy_cell",
+  "name": {
+    "translate": "collapsible_groups.group.ce_powah_energy_cell",
+    "fallback": "Powah Energy Cell"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "powah:energy_cell_starter"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_cell_basic"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_cell_hardened"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_cell_blazing"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_cell_niotic"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_cell_spirited"
+      },
+      {
+        "type": "item",
+        "id": "powah:energy_cell_nitro"
+      }
+    ]
+  }
+}

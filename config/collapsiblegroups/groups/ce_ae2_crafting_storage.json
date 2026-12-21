@@ -1,0 +1,32 @@
+{
+  "id": "ce_ae2_crafting_storage",
+  "name": {
+    "translate": "collapsible_groups.group.ce_ae2_crafting_storage",
+    "fallback": "AE2 Crafting Storage"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2:1k_crafting_storage"
+      },
+      {
+        "type": "item",
+        "id": "ae2:4k_crafting_storage"
+      },
+      {
+        "type": "item",
+        "id": "ae2:16k_crafting_storage"
+      },
+      {
+        "type": "item",
+        "id": "ae2:64k_crafting_storage"
+      },
+      {
+        "type": "item",
+        "id": "ae2:256k_crafting_storage"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+name = "Twerk Crop Growth"
+filename = "TwerkCropGrowth-neoforge-1.21.1-3.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "577285c72638a410e647f8a2eb822cec05d6b273"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6418777
+project-id = 873147
