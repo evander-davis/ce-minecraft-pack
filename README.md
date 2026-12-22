@@ -142,3 +142,9 @@ C&E Prickle Compatibility 1.0.0 is now included for Prickle 21.1.11. It prevents
 Applied Create adds mechanical crafting providers and rotational P2P tunnels. AE2 Pattern Crafter, AE2 Import Export Card, AE2 Network Analyser, AE2 Utility and AE2 Things expand pattern management, wireless inventory access, diagnostics and storage. AE2 Things 1.4.2-beta is the original project's NeoForge 1.21.1 build.
 
 Logistics Network adds wireless logistics. Draconic Evolution uses Brandon's Core and the existing CodeChicken Lib. Search JEI for **ME Draconic Pattern Provider** to connect fusion crafting to AE2. Apothic Automation adds item transfer support to Apotheosis workstations, including upgrade supplies in Gem Cases.
+
+## AE2 storage, wireless access and automation (1.4.21)
+
+AEInfinityBooster adds wireless range and dimension cards. Keep the remote network loaded for cross-dimensional access. EnderDrives shares storage between ME networks by frequency. ME Requester maintains target stock levels, AE2 Crafting Tree displays crafting dependencies, and PackagedAuto handles large recipes.
+
+Immersive Energistics adds ME wire connections. Soulplied Energistics connects Industrial Foregoing Souls to AE2. Advanced Peripherals provides the CC: Tweaked ME Bridge. Just Dyna Things expands Just Dire Things. These nine builds match the NeoForge versions installed in FTB Skies 2. The existing AE2 channel multiplier remains at 4×.
