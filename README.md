@@ -124,3 +124,15 @@ Mystical Agriculture and its addons now register their full crop sets. Seed avai
 C&E Farm Compatibility adds Biomes We've Gone cutting, milling, extraction, food and market recipes, adjusts the Cozy Home Stump Chair and connects Reliquary XP to Create Enchantment Industry. Its Java 21 source is in the maintainer's `ce-farm-compat` project alongside `ce-mystical-rebalance`.
 
 Just Enough Resources displays ore frequency by Y level in JEI. The 47 added modded ore charts use samples from 1,024 chunks each in the Overworld and Nether. Results vary with terrain. Left-click a group in JEI to expand or collapse it. Collapsible Groups 1.4.4 works with the JEI version required by Petrolpark. Growth Accelerator Tiers 1.0.4 works with NeoForge 21.1.244.
+
+## Mining, building and farming (1.4.19)
+
+In JEI, look up a specific ore block and open **World Gen**. Each mining tier has a separate page for the resources found in its sample. Check stone and deepslate ore blocks separately. The charts use 512 generated chunks per tier, sampled over two regions. Local peaks can differ, especially for rare ores or large deposits.
+
+Sparse Structures now uses 1.2 for general spacing in new chunks. Mansions keep their separate factor of 2. Compact Machines loads all eight basic templates and their recipes on world load. The optional room upgrades remain separate.
+
+Sheep can graze on lush grass and lush dirt even when mob griefing is off. Hoe the soil for Farming for Blockheads fertilizers. Golden and Rotten Eggs accept lush dirt, lush grass and lush farmland. Common crafting recipes accept lush variants. For machines that require vanilla dirt or grass, convert the lush block in the crafting grid.
+
+The Iron, Glass, Ominous and Undead Chairs from Cozy Home and the Wood Chair from Twilight Forest Dungeons & Villages now have crafting recipes. Utilitarian and Supplementaries join Building Gadgets 2. Supplementaries is pinned to 3.8.9 for NeoForge 21.1.244.
+
+C&E Prickle Compatibility 1.0.0 is now included for Prickle 21.1.11. It prevents intermittent Runelic currency configuration errors during world loading. Recheck its version range when updating Prickle.

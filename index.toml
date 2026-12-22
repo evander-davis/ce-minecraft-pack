@@ -1574,7 +1574,7 @@ hash = "b5e8162dd7816023d455ca767f8fc91d7a316e97e931504fc741ddac356bc277"
 
 [[files]]
 file = "config/sparsestructures.json5"
-hash = "459991eab04e55687cdbed56903c671cf3a358c3d0d3a33cc691075e6ad4a644"
+hash = "e84b5ff03c3853ea6ba37187f138c66b25dfaedbc98b4bee83b5da06263190ac"
 
 [[files]]
 file = "config/structure_layout_optimizer.jsonc"
@@ -1879,12 +1879,16 @@ file = "mods/ce-passive-mythics-1.1.0.jar"
 hash = "f5a15d16e3cbc1bff7199b34699aca9dea31d08f3c4fed17c06c1ea033db25fa"
 
 [[files]]
+file = "mods/ce-prickle-compat-1.0.0.jar"
+hash = "461dcc028076f5095d7e808440045558098a6a31881b1c781fdbc6504ba45765"
+
+[[files]]
 file = "mods/ce-worldgen-compat-1.0.1.jar"
 hash = "064b654894576e6e548d8649254e002f18d53526494f59db780a8e8965bd38d2"
 
 [[files]]
-file = "mods/ce_farm_compat-neoforge-1.21.1-1.0.0.jar"
-hash = "270f4c11b44fd0caace745214d240ef7c43e73d70d02b866fee8870732109c55"
+file = "mods/ce_farm_compat-neoforge-1.21.1-1.1.0.jar"
+hash = "9ab0194d7424ded0ec382b490f6349f9a75198077790d5e86551eeffe5ec0bc5"
 
 [[files]]
 file = "mods/ce_mystical_expansion-neoforge-1.21.1-1.0.0.jar"
@@ -2511,6 +2515,11 @@ hash = "29c06b3e0967fc14ae933578876dbb94132f98c89e46449c9f33edf60bb3c762"
 metafile = true
 
 [[files]]
+file = "mods/moonlight.pw.toml"
+hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
+metafile = true
+
+[[files]]
 file = "mods/moreculling.pw.toml"
 hash = "d126f045e2cc43c9142ea4bcb2acec1917351fc6416eb71bf0bc8d32f7bfe69f"
 metafile = true
@@ -2816,6 +2825,11 @@ hash = "aa000600e9f80f58608b843407cffb8eeed3b37d03582e44f34e62403a6cf93b"
 metafile = true
 
 [[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "2a2b9478b96d83d7ab8d62f17a4acc68332df7efaecad3b584f781b589a22228"
+metafile = true
+
+[[files]]
 file = "mods/swinging-lanterns.pw.toml"
 hash = "3c6b1723b53f1f336ee70a340e8b540b9544fea4bee07c24053def6d1ccfbdac"
 metafile = true
@@ -2883,6 +2897,11 @@ metafile = true
 [[files]]
 file = "mods/uranus.pw.toml"
 hash = "871c2c9e058c001c3eae91d7f6329fae068d284defb758a7c9552a919ee78f21"
+metafile = true
+
+[[files]]
+file = "mods/utilitarian.pw.toml"
+hash = "74104b7854f3ee565c7c47e8f01fcbfba464aa33f5d9d1be9e026b8da09abc26"
 metafile = true
 
 [[files]]
