@@ -1,0 +1,13 @@
+name = "AE2 Pattern Crafter"
+filename = "ae2patterncrafter-1.21.1-1.1.17.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7e7a1764a6034c0fc976405308e47bb3705d184a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10399250
+project-id = 1797455

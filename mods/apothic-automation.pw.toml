@@ -1,0 +1,13 @@
+name = "Apothic Automation"
+filename = "apothic_automation-1.21.1-neoforge-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "17bf5ef51ee083ac217ca13a7de56ea169b23480"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9769819
+project-id = 1825701

@@ -136,3 +136,9 @@ Sheep can graze on lush grass and lush dirt even when mob griefing is off. Hoe t
 The Iron, Glass, Ominous and Undead Chairs from Cozy Home and the Wood Chair from Twilight Forest Dungeons & Villages now have crafting recipes. Utilitarian and Supplementaries join Building Gadgets 2. Supplementaries is pinned to 3.8.9 for NeoForge 21.1.244.
 
 C&E Prickle Compatibility 1.0.0 is now included for Prickle 21.1.11. It prevents intermittent Runelic currency configuration errors during world loading. Recheck its version range when updating Prickle.
+
+## ME network and Draconic Evolution (1.4.20)
+
+Applied Create adds mechanical crafting providers and rotational P2P tunnels. AE2 Pattern Crafter, AE2 Import Export Card, AE2 Network Analyser, AE2 Utility and AE2 Things expand pattern management, wireless inventory access, diagnostics and storage. AE2 Things 1.4.2-beta is the original project's NeoForge 1.21.1 build.
+
+Logistics Network adds wireless logistics. Draconic Evolution uses Brandon's Core and the existing CodeChicken Lib. Search JEI for **ME Draconic Pattern Provider** to connect fusion crafting to AE2. Apothic Automation adds item transfer support to Apotheosis workstations, including upgrade supplies in Gem Cases.

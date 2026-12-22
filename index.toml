@@ -1703,8 +1703,38 @@ hash = "361a6afe298a1a3265be267647ce95ae1743306a9b9e416c71887ca33ea14838"
 metafile = true
 
 [[files]]
+file = "mods/ae2-draconic-fusion-autocrafter.pw.toml"
+hash = "1e454425799a8b20f812ae9e8d13e116ab6517d2be01c1ce6f1ac7886fd917cc"
+metafile = true
+
+[[files]]
+file = "mods/ae2-import-export-card.pw.toml"
+hash = "947cf150acb94e8f13e1e11f15c17dcbe9ceb2ede951a9aa47781d853a18cace"
+metafile = true
+
+[[files]]
 file = "mods/ae2-jei-integration.pw.toml"
 hash = "491974dc6adba0e893fb755f55dfe833a1076ba49fdf9e4f92b8b9fa069ce9b5"
+metafile = true
+
+[[files]]
+file = "mods/ae2-network-analyser.pw.toml"
+hash = "d3f70105c53fea2eff787d2cd7c3adcfbc99019104a6ed1454a3ae715613730e"
+metafile = true
+
+[[files]]
+file = "mods/ae2-pattern-crafter.pw.toml"
+hash = "e82664eaf4312b85e1d2dc5a36baea570f65e98d61e1509a793e084d6e7fbe76"
+metafile = true
+
+[[files]]
+file = "mods/ae2-things-forge.pw.toml"
+hash = "67b76e29b60a2869859d15a85ff2ba4377a0a21c9ad57f3213ec866605ca04c5"
+metafile = true
+
+[[files]]
+file = "mods/ae2-utility.pw.toml"
+hash = "710804be55040ddbd9ffe383e1fb2a4da4d05dfce70f60540f5cd24b63b07ae1"
 metafile = true
 
 [[files]]
@@ -1733,6 +1763,11 @@ hash = "5fbeebfba16e5480242c5e0db97a9167289500e53bc0df1a0a872c0e62f55de8"
 metafile = true
 
 [[files]]
+file = "mods/apothic-automation.pw.toml"
+hash = "201ac1716c189144605b41dcde56f7c339f296b019e7a4cbe701574d9403cf93"
+metafile = true
+
+[[files]]
 file = "mods/apothic-enchanting.pw.toml"
 hash = "1c5cbffb4e5dc40c83437c37ed6be96d8a4f152053e9bb01681b867ab326ce38"
 metafile = true
@@ -1745,6 +1780,11 @@ metafile = true
 [[files]]
 file = "mods/appleskin.pw.toml"
 hash = "3f910a2722d6884203aba5eee8f5c129ea3c2e0b78bc683b2d7b5604fec755f5"
+metafile = true
+
+[[files]]
+file = "mods/applied-create.pw.toml"
+hash = "7d52126e351195c5f6db9d913cca6597c703d478412cf6015f933926949bd68f"
 metafile = true
 
 [[files]]
@@ -1835,6 +1875,11 @@ metafile = true
 [[files]]
 file = "mods/bookshelf.pw.toml"
 hash = "cf914684c4151076b726116a66f7bc81a6116655551bcce70a9e64e34e5aa308"
+metafile = true
+
+[[files]]
+file = "mods/brandons-core.pw.toml"
+hash = "7904c140247e0d8a87231cf4d36718fc018e0f851dbec2517b673acdc25547df"
 metafile = true
 
 [[files]]
@@ -2108,6 +2153,11 @@ metafile = true
 [[files]]
 file = "mods/deeperdarker.pw.toml"
 hash = "ebb3df18070c94169933965dc6ef11ea68adb2b362623417e6b129f0af9a1bbe"
+metafile = true
+
+[[files]]
+file = "mods/draconic-evolution.pw.toml"
+hash = "5b4d79435b6c6307cdcb141561b46a536fcf317a5661dbcafe33dfcde3cfe80f"
 metafile = true
 
 [[files]]
@@ -2388,6 +2438,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "d48948d8dbdf7ca96c4bc34be4aed08313d3a7707acab9ed12fb894b470bce58"
+metafile = true
+
+[[files]]
+file = "mods/logistics-network.pw.toml"
+hash = "aba85532d2f1dd9eb31428e1b769413e17747ab7a7710c5876ad847bc77f9837"
 metafile = true
 
 [[files]]
