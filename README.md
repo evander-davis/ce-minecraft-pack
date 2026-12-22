@@ -148,3 +148,11 @@ Logistics Network adds wireless logistics. Draconic Evolution uses Brandon's Cor
 AEInfinityBooster adds wireless range and dimension cards. Keep the remote network loaded for cross-dimensional access. EnderDrives shares storage between ME networks by frequency. ME Requester maintains target stock levels, AE2 Crafting Tree displays crafting dependencies, and PackagedAuto handles large recipes.
 
 Immersive Energistics adds ME wire connections. Soulplied Energistics connects Industrial Foregoing Souls to AE2. Advanced Peripherals provides the CC: Tweaked ME Bridge. Just Dyna Things expands Just Dire Things. These nine builds match the NeoForge versions installed in FTB Skies 2. The existing AE2 channel multiplier remains at 4×.
+
+## Save compatibility and recipe fixes (1.4.22)
+
+Utilitarian now keeps recipe advancements enabled to preserve existing unlocks. Advanced Peripherals no longer adds a manual to an existing inventory on first join. Both changes use shared mod defaults.
+
+C&E Pack Compatibility 1.0.0 handles incomplete PackagedAuto packages in JEI, avoids duplicate Create potion registration and queues Create Big Cannons client setup on the main thread. It repairs the shared enchantment and wrench tags, marks absent integrations optional, and restores six Twilight Forest Dungeons & Villages recipes, Create Deco placard dyeing and Create BB match crafting. It also provides blackstone polishing fallbacks, fixes asset references and restores chain sounds using vanilla audio.
+
+The addon uses built-in mod resources and has no save migration. Its Java 21 source lives alongside the other maintainer projects in `~/projects/minecraft/ce-pack-compat`.

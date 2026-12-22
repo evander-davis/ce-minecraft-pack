@@ -5,6 +5,10 @@ file = "ce-prelaunch.ps1"
 hash = "f4fae48650514b4b47986c96d7a095bee9f607ca44935862acc1365662372a48"
 
 [[files]]
+file = "config/Advancedperipherals/world.toml"
+hash = "e209b32acf4d663457ea3786435f600679e616cd6b2dd779e52acf63f756f37e"
+
+[[files]]
 file = "config/Mekanism/generator-storage.toml"
 hash = "c7645ebe394e474e040d05d4609838f8e0b7aa110a0f6cfc312a9c0d979a9765"
 
@@ -1681,6 +1685,10 @@ file = "config/twilightforest-common.toml"
 hash = "0d549a05737b751577752292e1dc8affc5dbe0b5f2592ba08e5de2ee5753b6a7"
 
 [[files]]
+file = "config/utilitarian-common.toml"
+hash = "76dec6cef6243357c5453f95e7047cf9bce5496ce56e3361853bb50fc938fd9c"
+
+[[files]]
 file = "config/vanilla_structures/placement_structure_config.json5"
 hash = "10fad560389f96ec7cb04966a0948b7fe5ba126559194fc81d7e53b8fd73c7ad"
 
@@ -1961,6 +1969,10 @@ hash = "0e99cae781a2f28498be285f1a6dc23bf586aa1e992adbe835c9eca9d181fdc0"
 [[files]]
 file = "mods/ce_ore_compat-1.0.0.jar"
 hash = "6713fa6e7eb7c8dd179f9c1df4e44764de6167b3d4059d7c8d07d7d4fe8518fa"
+
+[[files]]
+file = "mods/ce_pack_compat-neoforge-1.21.1-1.0.0.jar"
+hash = "051e2f41392bfbb0cd74392931bec12366114de6543125d34e5f634e87660743"
 
 [[files]]
 file = "mods/ce_rain_everywhere-1.0.0.jar"
