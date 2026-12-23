@@ -4,11 +4,39 @@ This directory is the source of truth for C&E 1.21.1. It was initially imported 
 
 The pack uses CurseForge metadata for publicly hosted dependencies and serves the C&E-specific compatibility JARs directly with the pack. The live CurseForge instance is not used as pack source.
 
-## Updating to 1.4.23
+## Updating to 1.4.24
 
 Keep your existing Prism instance. Before your first launch, close Minecraft and select **Edit → Version → NeoForge → Change version** in Prism. Select **21.1.268** for Minecraft **1.21.1** and use Java 21. The usual pre-launch step updates mods and shared settings. A new import is only needed for a new installation. The Windows starter is available from [Releases](https://github.com/evander-davis/ce-minecraft-pack/releases).
 
-This version adds XyCraft Core, World, Machines and Override, Crafting Tweaks and fourteen collapsible groups for Sophisticated Storage and Sophisticated Backpacks in JEI. XyCraft ores occur in newly generated terrain. CC: Tweaked 1.122.0 includes the [private network access fix](https://github.com/cc-tweaked/CC-Tweaked/security/advisories/GHSA-g5h5-fp5g-fmx4). The small C&E Multiplayer JEI addon lets Compact Machines use the synchronized registry when playing on a dedicated server.
+C&E now exposes just the XyCraft Extractor. Core, Machines and World are required dependencies on both sides. Leave all three enabled. The C&E addon suppresses XyCraft terrain generation and other crafting recipes and hides the extra items. Override is no longer bundled. Existing chunks are preserved.
+
+Craft one extractor with these rows, from top to bottom.
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Stone | Hopper | Stone |
+| Iron ingot | Piston | Iron ingot |
+| Iron ingot | Pointed dripstone | Iron ingot |
+
+Use JEI for the applicable extraction recipes, including Applied Energistics 2. The pack retains Crafting Tweaks and fourteen collapsible groups for Sophisticated Storage and Sophisticated Backpacks. CC: Tweaked 1.122.0 includes the [private network access fix](https://github.com/cc-tweaked/CC-Tweaked/security/advisories/GHSA-g5h5-fp5g-fmx4). The small C&E Multiplayer JEI addon lets Compact Machines use the synchronized registry when playing on a dedicated server.
+
+### Linux and Omarchy
+
+For a new instance import **CE-Prism-Linux-1.4.24.zip** from [Releases](https://github.com/evander-davis/ce-minecraft-pack/releases/tag/v1.4.24). Choose Java 21. On Linux the launcher calls Packwiz directly. Keep your existing instance if you have one.
+
+For an existing C&E instance without working updates, quit Minecraft and Prism. Download the [Linux setup utility](https://evander-davis.github.io/ce-minecraft-pack/prism/enable-linux-updates.py) and run it once with Python 3. You can also supply the instance directory as the last argument. Use the optional --check flag to inspect without making changes.
+
+```bash
+python3 enable-linux-updates.py
+```
+
+Verify the instance path and type APPLY. The utility backs up the launcher settings, supplies the verified bootstrap, enables the command below and updates the original 21.1.244 loader to 21.1.268. It sets aside superseded CC, owo and XyCraft Override builds after verifying their hashes. Check any existing custom launch command before replacing it. The utility leaves saves, maps, controls and shaders alone. Relaunch through Prism to receive published updates. Allow Packwiz to finish before joining. Do not choose to continue without updating if it reports a download failure.
+
+If the correct loader and bootstrap are already installed, you can enable the instance override under **Edit → Settings → Custom commands** and paste this single line in the pre-launch field.
+
+```text
+"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://evander-davis.github.io/ce-minecraft-pack/pack.toml
+```
 
 ## Pack distribution
 
@@ -58,7 +86,7 @@ Build the one-time Prism import ZIP with:
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Build-Prism-Starter.ps1
 ```
 
-The generated ZIP is written under `dist/`. On its first launch, the included pre-launch script looks for the existing CurseForge `C&E 1.21.1` profile and copies player-owned data into Prism. It copies rather than moves, and never deletes the CurseForge copy.
+Add `-Target Linux` to build the Linux ZIP. Both starter ZIPs are written under `dist/`. On its first launch, the Windows pre-launch script looks for the existing CurseForge `C&E 1.21.1` profile and copies player-owned data into Prism. It copies rather than moves, and never deletes the CurseForge copy.
 
 ## Player-owned files
 

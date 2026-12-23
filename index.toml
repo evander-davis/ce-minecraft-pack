@@ -2011,6 +2011,10 @@ file = "mods/ce-worldgen-compat-1.0.1.jar"
 hash = "064b654894576e6e548d8649254e002f18d53526494f59db780a8e8965bd38d2"
 
 [[files]]
+file = "mods/ce_extractor-neoforge-1.21.1-1.0.0.jar"
+hash = "2986a0a3ceabf05d82644c4638858ecff0d2e4b46dc2deed796e802c2e316f65"
+
+[[files]]
 file = "mods/ce_farm_compat-neoforge-1.21.1-1.1.0.jar"
 hash = "9ab0194d7424ded0ec382b490f6349f9a75198077790d5e86551eeffe5ec0bc5"
 
@@ -3119,11 +3123,6 @@ metafile = true
 [[files]]
 file = "mods/xycraft-machines.pw.toml"
 hash = "db70f72a657e713def1432d7ebd5ccb507596719857e77cb30a6ea889dd6e08f"
-metafile = true
-
-[[files]]
-file = "mods/xycraft-override.pw.toml"
-hash = "fdb8b35db1b526c2ac8b913b72994ffb230ac346ac8b490ea800320b5e13791f"
 metafile = true
 
 [[files]]
