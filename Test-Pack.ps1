@@ -5,6 +5,19 @@ $ErrorActionPreference = 'Stop'
 
 & (Join-Path $PSScriptRoot 'Invoke-Packwiz.ps1') refresh
 
+# The pre-launch hook updates pack files, but the launcher owns the loader version.
+$packDefinition = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'pack.toml') -Raw
+$prism = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'prism/mmc-pack.json') -Raw | ConvertFrom-Json
+foreach ($pair in @(@('minecraft', 'net.minecraft'), @('neoforge', 'net.neoforged'))) {
+    $setting = $pair[0]
+    $uid = $pair[1]
+    $match = [regex]::Match($packDefinition, ('(?m)^' + $setting + '\s*=\s*"([^"]+)"'))
+    $component = @($prism.components | Where-Object { $_.uid -eq $uid })
+    if (-not $match.Success -or $component.Count -ne 1 -or $component[0].version -cne $match.Groups[1].Value) {
+        throw "Check $setting in pack.toml and prism/mmc-pack.json. Players need the same game and loader versions."
+    }
+}
+
 $indexPath = Join-Path $PSScriptRoot 'index.toml'
 $indexedPaths = Select-String -LiteralPath $indexPath -Pattern '^file = "(.+)"$' |
     ForEach-Object { $_.Matches[0].Groups[1].Value.Replace('\', '/') }

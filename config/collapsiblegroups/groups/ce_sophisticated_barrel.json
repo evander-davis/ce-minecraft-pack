@@ -1,0 +1,36 @@
+{
+  "id": "ce_sophisticated_barrel",
+  "name": {
+    "translate": "collapsible_groups.group.ce_sophisticated_barrel",
+    "fallback": "Sophisticated Barrels"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:barrel"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:copper_barrel"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:iron_barrel"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:gold_barrel"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:diamond_barrel"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:netherite_barrel"
+      }
+    ]
+  }
+}

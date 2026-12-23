@@ -1,0 +1,24 @@
+{
+  "id": "ce_sophisticated_storage_downgrade",
+  "name": {
+    "translate": "collapsible_groups.group.ce_sophisticated_storage_downgrade",
+    "fallback": "Storage Stack Downgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_downgrade_tier_1"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_downgrade_tier_2"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:stack_downgrade_tier_3"
+      }
+    ]
+  }
+}

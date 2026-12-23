@@ -1,0 +1,36 @@
+{
+  "id": "ce_sophisticated_limited_barrel_4",
+  "name": {
+    "translate": "collapsible_groups.group.ce_sophisticated_limited_barrel_4",
+    "fallback": "Limited Barrels (4 Slots)"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:limited_barrel_4"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:limited_copper_barrel_4"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:limited_iron_barrel_4"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:limited_gold_barrel_4"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:limited_diamond_barrel_4"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:limited_netherite_barrel_4"
+      }
+    ]
+  }
+}

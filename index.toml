@@ -793,6 +793,62 @@ file = "config/collapsiblegroups/groups/ce_seats.json"
 hash = "512e5c204d7d7d98e3906eabba70e5a601a085fce1f592615152019075cf9b1a"
 
 [[files]]
+file = "config/collapsiblegroups/groups/ce_sophisticated_backpack.json"
+hash = "84fa8fa2788db7bc3cfe29ce924e4151b183ea4617e86a75bc8f9ccbc70c972b"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_sophisticated_backpack_downgrade.json"
+hash = "6eb17ca77ac5749d36db13450c1be1187b02e4b8cabef124b841e4a06fa161e8"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_sophisticated_backpack_stack.json"
+hash = "cc3191eafc72106b8d91718efef18a5f5d9aeffd7c58c70c30b77dec4865ccd4"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_sophisticated_barrel.json"
+hash = "00584e97cdb86d2e160a02a79a85175282300401a907d67b5ff347fa10931915"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_sophisticated_chest.json"
+hash = "7607210669f8a306d9dc1d31891233bcac2fa641e0a333b5ed995d0a9136a244"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_sophisticated_connectors.json"
+hash = "60dae10c573448e01c0f61b2969d24f48637a4f30c8801d6ac53d4d081d39513"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_sophisticated_limited_barrel_1.json"
+hash = "47318fe2be6ec134304ca8829480a0b8a7dea1d0721d5e7276c1474904d7aed4"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_sophisticated_limited_barrel_2.json"
+hash = "67f9e5cf7277dae38509229ca1a7310b9a6f94448c9b3491a68c2bf5108696ef"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_sophisticated_limited_barrel_3.json"
+hash = "072b0b1278737bb84e30f24ae11696e8c8ca30516c483d41098133d3b82bd361"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_sophisticated_limited_barrel_4.json"
+hash = "b70b753c363d0c2edbcebec1594a3500aa77cbadec8528946a4b5adeab272cad"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_sophisticated_shulker_box.json"
+hash = "bcb090bc88179144025a65c0ee080c9b5351c79a44e673eb8c69ba1416c0d293"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_sophisticated_storage_downgrade.json"
+hash = "3816374d9fa84629321d6cb93e4fd339bfa0d429db10920c7f18f5ffa94eb477"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_sophisticated_storage_stack.json"
+hash = "51454026cf42bfd2e41588fa4d30420b0762a0ed9346e6a9d6df258e6b5fe2f7"
+
+[[files]]
+file = "config/collapsiblegroups/groups/ce_sophisticated_tier_upgrades.json"
+hash = "2ee8e70282a3e05e35ec70f7a6f32ac097a59a991f77f7bec0afdda8b5be1a7a"
+
+[[files]]
 file = "config/collapsiblegroups/groups/ce_toolboxes.json"
 hash = "405ac011fac80671ed6c15cfaf0fc39b4a5ec3889c2cc3169f093a8ee0bd571c"
 
@@ -1927,7 +1983,7 @@ metafile = true
 
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
-hash = "e42363c32c9b6323eea977283c928cec373bfc415534ec92e9c3367ee8c54256"
+hash = "bef7f46e38b038b0ee236735061002f26eebc05da8ffabd14819cd9c31b312ec"
 metafile = true
 
 [[files]]
@@ -1957,6 +2013,10 @@ hash = "064b654894576e6e548d8649254e002f18d53526494f59db780a8e8965bd38d2"
 [[files]]
 file = "mods/ce_farm_compat-neoforge-1.21.1-1.1.0.jar"
 hash = "9ab0194d7424ded0ec382b490f6349f9a75198077790d5e86551eeffe5ec0bc5"
+
+[[files]]
+file = "mods/ce_multiplayer_jei-neoforge-1.21.1-1.0.0.jar"
+hash = "32b9469b28c0dc86a6fb49bda13019018873a9de27f5ab552687d41e16d48811"
 
 [[files]]
 file = "mods/ce_mystical_expansion-neoforge-1.21.1-1.0.0.jar"
@@ -2031,6 +2091,11 @@ metafile = true
 [[files]]
 file = "mods/cozy-home-forge-neoforge-port.pw.toml"
 hash = "65320f764a209d01bcda47982746526a291f5823f5773c4855c33e346c4acdbb"
+metafile = true
+
+[[files]]
+file = "mods/crafting-tweaks.pw.toml"
+hash = "9942062b933fc042f551ff9539c81ca37ef8e97eec7d35f7800805a9d285b956"
 metafile = true
 
 [[files]]
@@ -2718,7 +2783,7 @@ metafile = true
 
 [[files]]
 file = "mods/owo-lib.pw.toml"
-hash = "3db5943419e6b6f4e33946266be8797230434573bc68dbe3a77d72f19001ae0c"
+hash = "6514f98b34602b789fc2dbcafe7a67468d1c94d74965a0142a79b7ab23628a9a"
 metafile = true
 
 [[files]]
@@ -3049,6 +3114,26 @@ metafile = true
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
 hash = "62eaf7c193d20dbec89944f6e1401ce64a80d8d704830a988d24c1498d8316e2"
+metafile = true
+
+[[files]]
+file = "mods/xycraft-machines.pw.toml"
+hash = "db70f72a657e713def1432d7ebd5ccb507596719857e77cb30a6ea889dd6e08f"
+metafile = true
+
+[[files]]
+file = "mods/xycraft-override.pw.toml"
+hash = "fdb8b35db1b526c2ac8b913b72994ffb230ac346ac8b490ea800320b5e13791f"
+metafile = true
+
+[[files]]
+file = "mods/xycraft-world.pw.toml"
+hash = "a488bf5b598ec8bd152ab592ac6a1520cc0cddab6bf5c0b16a8b5141d34ef951"
+metafile = true
+
+[[files]]
+file = "mods/xycraft.pw.toml"
+hash = "d5791016a751ab3b6b0150effa5beb7e149637e5ac184c7913872bef58e2e87c"
 metafile = true
 
 [[files]]

@@ -1,0 +1,36 @@
+{
+  "id": "ce_sophisticated_shulker_box",
+  "name": {
+    "translate": "collapsible_groups.group.ce_sophisticated_shulker_box",
+    "fallback": "Sophisticated Shulker Boxes"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:shulker_box"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:copper_shulker_box"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:iron_shulker_box"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:gold_shulker_box"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:diamond_shulker_box"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:netherite_shulker_box"
+      }
+    ]
+  }
+}

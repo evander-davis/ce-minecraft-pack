@@ -1,0 +1,36 @@
+{
+  "id": "ce_sophisticated_chest",
+  "name": {
+    "translate": "collapsible_groups.group.ce_sophisticated_chest",
+    "fallback": "Sophisticated Chests"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:chest"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:copper_chest"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:iron_chest"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:gold_chest"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:diamond_chest"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedstorage:netherite_chest"
+      }
+    ]
+  }
+}

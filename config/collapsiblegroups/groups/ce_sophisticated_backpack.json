@@ -1,0 +1,36 @@
+{
+  "id": "ce_sophisticated_backpack",
+  "name": {
+    "translate": "collapsible_groups.group.ce_sophisticated_backpack",
+    "fallback": "Sophisticated Backpacks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:backpack"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:copper_backpack"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:iron_backpack"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:gold_backpack"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:diamond_backpack"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:netherite_backpack"
+      }
+    ]
+  }
+}

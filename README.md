@@ -4,6 +4,12 @@ This directory is the source of truth for C&E 1.21.1. It was initially imported 
 
 The pack uses CurseForge metadata for publicly hosted dependencies and serves the C&E-specific compatibility JARs directly with the pack. The live CurseForge instance is not used as pack source.
 
+## Updating to 1.4.23
+
+Keep your existing Prism instance. Before your first launch, close Minecraft and select **Edit → Version → NeoForge → Change version** in Prism. Select **21.1.268** for Minecraft **1.21.1** and use Java 21. The usual pre-launch step updates mods and shared settings. A new import is only needed for a new installation. The Windows starter is available from [Releases](https://github.com/evander-davis/ce-minecraft-pack/releases).
+
+This version adds XyCraft Core, World, Machines and Override, Crafting Tweaks and fourteen collapsible groups for Sophisticated Storage and Sophisticated Backpacks in JEI. XyCraft ores occur in newly generated terrain. CC: Tweaked 1.122.0 includes the [private network access fix](https://github.com/cc-tweaked/CC-Tweaked/security/advisories/GHSA-g5h5-fp5g-fmx4). The small C&E Multiplayer JEI addon lets Compact Machines use the synchronized registry when playing on a dedicated server.
+
 ## Pack distribution
 
 The raw Packwiz pack files are committed to the repository root on `main` and published by GitHub Pages at:

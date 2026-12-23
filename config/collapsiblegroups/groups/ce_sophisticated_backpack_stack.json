@@ -1,0 +1,36 @@
+{
+  "id": "ce_sophisticated_backpack_stack",
+  "name": {
+    "translate": "collapsible_groups.group.ce_sophisticated_backpack_stack",
+    "fallback": "Backpack Stack Upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_starter_tier"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_1"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_2"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_3"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_4"
+      },
+      {
+        "type": "item",
+        "id": "sophisticatedbackpacks:stack_upgrade_omega_tier"
+      }
+    ]
+  }
+}
