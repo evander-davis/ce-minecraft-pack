@@ -4,11 +4,19 @@ This directory is the source of truth for C&E 1.21.1. It was initially imported 
 
 The pack uses CurseForge metadata for publicly hosted dependencies and serves the C&E-specific compatibility JARs directly with the pack. The live CurseForge instance is not used as pack source.
 
-## Updating to 1.4.24
+## Updating to 1.4.25
 
 Keep your existing Prism instance. Before your first launch, close Minecraft and select **Edit → Version → NeoForge → Change version** in Prism. Select **21.1.268** for Minecraft **1.21.1** and use Java 21. The usual pre-launch step updates mods and shared settings. A new import is only needed for a new installation. The Windows starter is available from [Releases](https://github.com/evander-davis/ce-minecraft-pack/releases).
 
-C&E now exposes just the XyCraft Extractor. Core, Machines and World are required dependencies on both sides. Leave all three enabled. The C&E addon suppresses XyCraft terrain generation and other crafting recipes and hides the extra items. Override is no longer bundled. Existing chunks are preserved.
+- Added Cooking for Blockheads 21.1.26 and Polymorph 1.1.0 for choosing between matching recipes in supported crafting screens.
+- Added the item tag `ce:irons_spell_scrolls` for Iron’s Spells ’n Spellbooks scrolls. In an Advanced Void Upgrade, choose Allow and Match Tags. Put a scroll in the tag slot, add that tag, and leave Match NBT off. Choose Void Always only if you want every matching incoming scroll destroyed. Test with a spare scroll before connecting an automated system.
+- Expanded Apotheosis Salvaging Table recipes with material-specific returns. Existing salvage and affix recipes remain. Empty personal items and remove valuable attachments before salvaging equipment.
+- Natural Iron’s necromancer spawns are restricted to night in dimensions with a normal sky cycle. Existing mobs, spawners and summons remain.
+- Craft six ordinary sand into three Snad in any arrangement. Two sand can still make suspicious sand. Red Snad and Soul Snad recipes are unchanged.
+
+## XyCraft Extractor
+
+C&E exposes just the XyCraft Extractor. Core, Machines and World are required dependencies on both sides. Leave all three enabled. The C&E addon suppresses XyCraft terrain generation and other crafting recipes and hides the extra items. Override is no longer bundled. Existing chunks are preserved.
 
 Craft one extractor with these rows, from top to bottom.
 

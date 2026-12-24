@@ -2043,6 +2043,10 @@ file = "mods/ce_rain_everywhere-1.0.0.jar"
 hash = "f3afc384db3f904ed9f0dd12c0c8f6ee0818d24bec1f5bcf4b1ba0b03bc42cfd"
 
 [[files]]
+file = "mods/ce_workshop-neoforge-1.21.1-1.0.0.jar"
+hash = "2ad4532e252e232c078e5861947bf5ca4985c053c8b029abdda453e7fd8971ae"
+
+[[files]]
 file = "mods/chipped.pw.toml"
 hash = "24c6c3fe917ffbcef04e788dec3e003d0ed03433bc00f9cf4f23fe9b85636aa7"
 metafile = true
@@ -2080,6 +2084,11 @@ metafile = true
 [[files]]
 file = "mods/compact-machines.pw.toml"
 hash = "dc42384932c78a1ee818af8d8535b51ebd836c6d1f13f3171d9bd83985565f04"
+metafile = true
+
+[[files]]
+file = "mods/cooking-for-blockheads.pw.toml"
+hash = "36653f8b0a058dfd69dc753d39818fcdb24524e2e77f79ed7f0aa15be0c34afd"
 metafile = true
 
 [[files]]
@@ -2838,6 +2847,11 @@ metafile = true
 [[files]]
 file = "mods/pneumaticcraft-repressurized.pw.toml"
 hash = "91398d6341806e725e8d177880accf5348ad1792ffdff53dd7d58c355be4e2fb"
+metafile = true
+
+[[files]]
+file = "mods/polymorph.pw.toml"
+hash = "152769b5dfbb92a836634e315898b23b6a555c60b6f05ddf38c00085f2b784f6"
 metafile = true
 
 [[files]]
