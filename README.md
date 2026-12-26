@@ -4,14 +4,20 @@ This directory is the source of truth for C&E 1.21.1. It was initially imported 
 
 The pack uses CurseForge metadata for publicly hosted dependencies and serves the C&E-specific compatibility JARs directly with the pack. The live CurseForge instance is not used as pack source.
 
-## Updating to 1.4.26
+## Updating to 1.4.27
 
 Keep your existing Prism instance. Before your first launch, close Minecraft and select **Edit → Version → NeoForge → Change version** in Prism. Select **21.1.268** for Minecraft **1.21.1** and use Java 21. The usual pre-launch step updates mods and shared settings. A new import is only needed for a new installation. The Windows starter is available from [Releases](https://github.com/evander-davis/ce-minecraft-pack/releases).
+
+- Speed, Energy and Chemical upgrades now cap at 16 each on supported Mekanism machines. Each tier multiplies the previous effect by about 1.334. Eight give 10× and sixteen give 100×. Machines still have physical limits such as available ingredients, whole ticks and output space.
+- Install one **Stack Upgrade** alongside ordinary upgrades in an item-processing machine or factory. Each active lane processes as many complete recipes as its inputs and available space allow. Each active lane costs 50× its normal power per tick, even for a partial batch. Item inputs stay at one stack and item outputs hold eight. Drain each output to one stack or less before removing the upgrade.
+- Craft it with four Polonium Pellets in the corners, Ultimate Control Circuits above and below a Speed Upgrade, and netherite ingots on the left and right.
+- For bulk smelting, put a Pattern Provider above an Ultimate Smelting Factory, set the top to item input/output and enable auto-eject. Use 16 Speed and 16 Energy upgrades plus one Stack Upgrade. A 64 sand → 64 glass processing pattern reduces the number of AE2 operations for large orders. Use a single-item pattern for exact quantities.
+
+## Factory and storage changes in 1.4.26
 
 - Search JEI for **Compacting Drawer Upgrade** (three tiers) or **Simple Compacting Drawer Upgrade** (two tiers). Use the normal compacting drawer recipe with redstone dust in place of the drawer. Right-click an existing Functional Storage item drawer using the upgrade. The drawer selects the stored form automatically. For the two-tier version, starting with an ingot normally pairs it with its block. Use the three-tier version for nuggets, ingots and blocks together.
 - A conversion needs a compatible recipe chain, sufficient capacity and at most three storage upgrades. Separate unrelated items or add capacity before trying again. A refusal costs no upgrade.
 - Adjacent vanilla clear glass blocks connect visually. Panes and stained glass are unchanged.
-- Mekanism machines that support Speed or Energy upgrades accept up to 32 of each. The first eight keep their previous scaling. Higher tiers scale gradually up to four times the old maximum multiplier, subject to machine-specific limits.
 - Doubled vanilla gold generation attempts in all eight Tiered Mining Dimensions. Other dimensions retain their ore settings. Applies when chunks generate.
 
 ## Workshop additions in 1.4.25
