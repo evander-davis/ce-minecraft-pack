@@ -2019,6 +2019,10 @@ file = "mods/ce_farm_compat-neoforge-1.21.1-1.1.0.jar"
 hash = "9ab0194d7424ded0ec382b490f6349f9a75198077790d5e86551eeffe5ec0bc5"
 
 [[files]]
+file = "mods/ce_industry-neoforge-1.21.1-1.0.0.jar"
+hash = "92ca19f56295adfbd7eca662e1278e62a42a17f44fa82a1b37485b22771d5b9c"
+
+[[files]]
 file = "mods/ce_multiplayer_jei-neoforge-1.21.1-1.0.0.jar"
 hash = "32b9469b28c0dc86a6fb49bda13019018873a9de27f5ab552687d41e16d48811"
 

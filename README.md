@@ -4,9 +4,17 @@ This directory is the source of truth for C&E 1.21.1. It was initially imported 
 
 The pack uses CurseForge metadata for publicly hosted dependencies and serves the C&E-specific compatibility JARs directly with the pack. The live CurseForge instance is not used as pack source.
 
-## Updating to 1.4.25
+## Updating to 1.4.26
 
 Keep your existing Prism instance. Before your first launch, close Minecraft and select **Edit → Version → NeoForge → Change version** in Prism. Select **21.1.268** for Minecraft **1.21.1** and use Java 21. The usual pre-launch step updates mods and shared settings. A new import is only needed for a new installation. The Windows starter is available from [Releases](https://github.com/evander-davis/ce-minecraft-pack/releases).
+
+- Search JEI for **Compacting Drawer Upgrade** (three tiers) or **Simple Compacting Drawer Upgrade** (two tiers). Use the normal compacting drawer recipe with redstone dust in place of the drawer. Right-click an existing Functional Storage item drawer using the upgrade. The drawer selects the stored form automatically. For the two-tier version, starting with an ingot normally pairs it with its block. Use the three-tier version for nuggets, ingots and blocks together.
+- A conversion needs a compatible recipe chain, sufficient capacity and at most three storage upgrades. Separate unrelated items or add capacity before trying again. A refusal costs no upgrade.
+- Adjacent vanilla clear glass blocks connect visually. Panes and stained glass are unchanged.
+- Mekanism machines that support Speed or Energy upgrades accept up to 32 of each. The first eight keep their previous scaling. Higher tiers scale gradually up to four times the old maximum multiplier, subject to machine-specific limits.
+- Doubled vanilla gold generation attempts in all eight Tiered Mining Dimensions. Other dimensions retain their ore settings. Applies when chunks generate.
+
+## Workshop additions in 1.4.25
 
 - Added Cooking for Blockheads 21.1.26 and Polymorph 1.1.0 for choosing between matching recipes in supported crafting screens.
 - Added the item tag `ce:irons_spell_scrolls` for Iron’s Spells ’n Spellbooks scrolls. In an Advanced Void Upgrade, choose Allow and Match Tags. Put a scroll in the tag slot, add that tag, and leave Match NBT off. Choose Void Always only if you want every matching incoming scroll destroyed. Test with a spare scroll before connecting an automated system.
