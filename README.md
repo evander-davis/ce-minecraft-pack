@@ -4,9 +4,14 @@ This directory is the source of truth for C&E 1.21.1. It was initially imported 
 
 The pack uses CurseForge metadata for publicly hosted dependencies and serves the C&E-specific compatibility JARs directly with the pack. The live CurseForge instance is not used as pack source.
 
-## Updating to 1.4.27
+## Updating to 1.4.28
 
 Keep your existing Prism instance. Before your first launch, close Minecraft and select **Edit → Version → NeoForge → Change version** in Prism. Select **21.1.268** for Minecraft **1.21.1** and use Java 21. The usual pre-launch step updates mods and shared settings. A new import is only needed for a new installation. The Windows starter is available from [Releases](https://github.com/evander-davis/ce-minecraft-pack/releases).
+
+- In AE2 Crafting and Pattern Encoding Terminals, use the Polymorph button near the output to choose between recipes that match the same ingredients. The button appears only for conflicts. Almost Unified still handles material unification.
+- Respawning no longer gives a Modern Industrialization guidebook or a Gravestone obituary. New players still receive their first guidebook. Graves still work.
+
+## Factory changes in 1.4.27
 
 - Speed, Energy and Chemical upgrades now cap at 16 each on supported Mekanism machines. Each tier multiplies the previous effect by about 1.334. Eight give 10× and sixteen give 100×. Machines still have physical limits such as available ingredients, whole ticks and output space.
 - Install one **Stack Upgrade** alongside ordinary upgrades in an item-processing machine or factory. Each active lane processes as many complete recipes as its inputs and available space allow. Each active lane costs 50× its normal power per tick, even for a partial batch. Item inputs stay at one stack and item outputs hold eight. Drain each output to one stack or less before removing the upgrade.

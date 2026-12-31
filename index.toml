@@ -1386,7 +1386,7 @@ hash = "6509ae4ffdec69d81c54f5d52e42c6d7d507b68bd019e658486b37908c1a7ed8"
 
 [[files]]
 file = "config/gravestone-server.toml"
-hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
+hash = "68d3dedfc0d971ab30ad65ae96776fa9862b7a3d99c9574a4795c7e1bfdebb5a"
 
 [[files]]
 file = "config/gravestonecurioscompat-common.toml"
@@ -1511,6 +1511,10 @@ hash = "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
 [[files]]
 file = "config/lithostitched.json"
 hash = "d8a63933ec4757186a594debea59dd35724a0a895fe601b324f96217c28312df"
+
+[[files]]
+file = "config/modern_industrialization-server.toml"
+hash = "6a2f5521b12e865cbfcf677ccea9d900d0a9957927e5637a7d955fd3c78ea241"
 
 [[files]]
 file = "config/moreculling.toml"
@@ -2856,6 +2860,11 @@ metafile = true
 [[files]]
 file = "mods/polymorph.pw.toml"
 hash = "152769b5dfbb92a836634e315898b23b6a555c60b6f05ddf38c00085f2b784f6"
+metafile = true
+
+[[files]]
+file = "mods/polymorphic-ae2.pw.toml"
+hash = "8f20b460f4e963a30281cae3ac4b8d543ef12a2fb75a05ddfbe0eaebb58204ff"
 metafile = true
 
 [[files]]

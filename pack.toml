@@ -1,11 +1,11 @@
 name = "C&E 1.21.1"
-version = "1.4.27"
+version = "1.4.28"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2059dab78a1893441feb0d7479a1c7002bc8a9ddd888ac306bb6383461831b17"
+hash = "2f24db35e375cbeef958bbb85da87fcc7ad924ca3c7d988376893bd81eb4bab4"
 
 [versions]
 minecraft = "1.21.1"
