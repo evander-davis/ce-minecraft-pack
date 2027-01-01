@@ -2015,8 +2015,8 @@ file = "mods/ce-worldgen-compat-1.0.1.jar"
 hash = "064b654894576e6e548d8649254e002f18d53526494f59db780a8e8965bd38d2"
 
 [[files]]
-file = "mods/ce_augmentation-neoforge-1.21.1-1.0.0.jar"
-hash = "64122329afe22ad272b01a7ed4514ae0eb3b4262a91c9ee6808a4ed615ddeaca"
+file = "mods/ce_augmentation-neoforge-1.21.1-1.1.0.jar"
+hash = "a39bedf5baca98fded7dd013a24c86a5c49196c3bc749fa22c66c3c2c6b524df"
 
 [[files]]
 file = "mods/ce_extractor-neoforge-1.21.1-1.0.0.jar"
