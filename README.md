@@ -4,9 +4,48 @@ This directory is the source of truth for C&E 1.21.1. It was initially imported 
 
 The pack uses CurseForge metadata for publicly hosted dependencies and serves the C&E-specific compatibility JARs directly with the pack. The live CurseForge instance is not used as pack source.
 
-## Updating to 1.4.28
+## Updating to 1.4.29
 
 Keep your existing Prism instance. Before your first launch, close Minecraft and select **Edit → Version → NeoForge → Change version** in Prism. Select **21.1.268** for Minecraft **1.21.1** and use Java 21. The usual pre-launch step updates mods and shared settings. A new import is only needed for a new installation. The Windows starter is available from [Releases](https://github.com/evander-davis/ce-minecraft-pack/releases).
+
+### Augmenting equipment
+
+- At either Apotheosis Augmenting Table, select an affix to view its effect. Hover for the full description and button costs. Scroll the list or use the arrows to see more.
+- Craft the **Ascendant Augmenting Table** with a standard Augmenting Table in the center, Netherite Ingots on the left and right, and **God-Fused Pearls** above and below. Leave the corners empty.
+- Select **Reroll...** to browse replacements. **Choose** changes only the selected affix for two Sigils of Enhancement and 223,190 XP points. The replacement's strength is rolled. **Random** keeps the usual one-sigil cost and 111,595 XP price. Upgrading a roll still works at both tables.
+- The Raven Enchanting Table shows live percentages for Eterna, Quanta and Arcana. All three scales run to 100. Your Eterna limit still applies.
+
+### Mystical Agriculture augments
+
+Use the **Infusion Altar** with the previous rank in the center. Start a new family with an Unattuned Augment. Place four of the target tier's essences on alternating pedestals and two of each listed catalyst on the other four. Search JEI for the exact rank. Install the result at a **Tinkering Table**.
+
+Tier 6 uses Insanium, 7 Ornium, 8 Lightium, 9 Tornium and 10 Ouranium. Armor bonuses add across pieces, even when ranks differ. Only the strongest of the same family on one piece counts. Flight and other on/off abilities stay single. Strength IV goes on swords.
+
+| Augment | Equipment tiers | Effect per piece | Infusion catalysts (two each) |
+|---|---|---|---|
+| Regeneration I–V | 6 / 7 / 8 / 9 / 10 | Restores 0.5 / 1 / 1.5 / 2 / 2.5 hearts per second. | Ghast Tear and Golden Apple |
+| Health Boost VI–X | 6 / 7 / 8 / 9 / 10 | +12 / 14 / 16 / 18 / 20 maximum hearts. | Glistering Melon Slice and Golden Apple |
+| Absorption VI–X | 6 / 7 / 8 / 9 / 10 | Grants 12 / 14 / 16 / 18 / 20 golden hearts every 8 minutes. | Gold Block and Golden Apple |
+| Luck IV–VIII | 6 / 7 / 8 / 9 / 10 | +4 / 5 / 6 / 7 / 8 Luck. | Rabbit’s Foot and Emerald Block |
+| Reach I–III | 6 / 8 / 10 | +1 / 2 / 3 blocks of interaction range. | Ender Pearl and Piston |
+| Long Strike I–II | 7 / 9 | +0.5 / 1 blocks of melee reach. | Blaze Rod and Ender Eye |
+| Quick Strikes I–V | 6 / 7 / 8 / 9 / 10 | +10 / 20 / 30 / 40 / 50% attack speed. | Sugar and Diamond Sword |
+| Force I–III | 6 / 8 / 10 | +5 / 10 / 15 melee damage. | Blaze Powder and Diamond Axe |
+| Spell Power I–III | 6 / 8 / 10 | +5 / 10 / 15% spell power. | Arcane Essence and Amethyst Cluster |
+| Mana Reserve I–V | 6 / 7 / 8 / 9 / 10 | +50 / 100 / 150 / 200 / 250 maximum mana. | Arcane Essence and Lapis Block |
+| Mana Flow I–V | 6 / 7 / 8 / 9 / 10 | +10 / 20 / 30 / 40 / 50% mana regeneration. | Arcane Essence and Prismarine Crystals |
+| Quick Casting I–II | 7 / 9 | +10 / 20% cast time reduction. | Arcane Essence and Clock |
+| Arcane Ward I–II | 7 / 9 | +5 / 10% spell resistance. | Arcane Essence and Obsidian |
+| Anchor I–III | 6 / 8 / 10 | +20 / 40 / 60% knockback resistance. | Anvil and Chain |
+| Deep Diver I–III | 6 / 8 / 10 | +25 / 50 / 75% swim speed. | Nautilus Shell and Heart of the Sea |
+| Precision I–V | 6 / 7 / 8 / 9 / 10 | +5 / 10 / 15 / 20 / 25 percentage points of critical chance. | Spectral Arrow and Spyglass |
+| Lifesteal I–II | 8 / 10 | Heal 4 / 8% of melee damage dealt. | Blood Rune and Ghast Tear |
+| Second Wind | 10 | Survive with 4 hearts, +2 per extra piece. 5 min cooldown. | Totem of Undying and Nether Star |
+| Strength IV | 6 | +40 main-hand sword damage. | Quartz Block and Diamond Sword |
+
+Four Regeneration V pieces heal 10 hearts per second. Four Lifesteal II pieces add up to 32%. Knockback resistance stops at 100% in Minecraft. Iron's Spells applies its normal casting formula. Absorption uses its existing recharge timer. Second Wind shares one cooldown across all four pieces and respects damage that bypasses invulnerability.
+
+## Changes in 1.4.28
 
 - In AE2 Crafting and Pattern Encoding Terminals, use the Polymorph button near the output to choose between recipes that match the same ingredients. The button appears only for conflicts. Almost Unified still handles material unification.
 - Respawning no longer gives a Modern Industrialization guidebook or a Gravestone obituary. New players still receive their first guidebook. Graves still work.
